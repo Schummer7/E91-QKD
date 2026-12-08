@@ -1,0 +1,248 @@
+{
+  "bases de Bob al azar": [
+    {
+      "f": 0.0,
+      "rondas": 20000,
+      "S": -2.8376,
+      "sigma_S": 0.0298,
+      "QBER": 0.0,
+      "bits_clave": 4379,
+      "tasa_DI": 1.0,
+      "acierto_eva": 0.5,
+      "veredicto": "CLAVE ACEPTADA"
+    },
+    {
+      "f": 0.1,
+      "rondas": 20000,
+      "S": -2.6698,
+      "sigma_S": 0.0318,
+      "QBER": 0.02,
+      "bits_clave": 4446,
+      "tasa_DI": 0.5396,
+      "acierto_eva": 0.5358,
+      "veredicto": "CLAVE ACEPTADA"
+    },
+    {
+      "f": 0.2,
+      "rondas": 20000,
+      "S": -2.5487,
+      "sigma_S": 0.0327,
+      "QBER": 0.0423,
+      "bits_clave": 4609,
+      "tasa_DI": 0.2624,
+      "acierto_eva": 0.5692,
+      "veredicto": "CLAVE ACEPTADA"
+    },
+    {
+      "f": 0.3,
+      "rondas": 20000,
+      "S": -2.4022,
+      "sigma_S": 0.0341,
+      "QBER": 0.0606,
+      "bits_clave": 4537,
+      "tasa_DI": 0.0185,
+      "acierto_eva": 0.5975,
+      "veredicto": "CLAVE ACEPTADA"
+    },
+    {
+      "f": 0.4,
+      "rondas": 20000,
+      "S": -2.3092,
+      "sigma_S": 0.0346,
+      "QBER": 0.0819,
+      "bits_clave": 4542,
+      "tasa_DI": 0.0,
+      "acierto_eva": 0.6393,
+      "veredicto": "ABORTAR"
+    },
+    {
+      "f": 0.5,
+      "rondas": 20000,
+      "S": -2.2081,
+      "sigma_S": 0.0349,
+      "QBER": 0.1105,
+      "bits_clave": 4342,
+      "tasa_DI": 0.0,
+      "acierto_eva": 0.6754,
+      "veredicto": "ABORTAR"
+    },
+    {
+      "f": 0.6,
+      "rondas": 20000,
+      "S": -1.9859,
+      "sigma_S": 0.0369,
+      "QBER": 0.1219,
+      "bits_clave": 4496,
+      "tasa_DI": 0.0,
+      "acierto_eva": 0.7099,
+      "veredicto": "ABORTAR"
+    },
+    {
+      "f": 0.7,
+      "rondas": 20000,
+      "S": -1.829,
+      "sigma_S": 0.0378,
+      "QBER": 0.1392,
+      "bits_clave": 4527,
+      "tasa_DI": 0.0,
+      "acierto_eva": 0.7338,
+      "veredicto": "ABORTAR"
+    },
+    {
+      "f": 0.8,
+      "rondas": 20000,
+      "S": -1.7067,
+      "sigma_S": 0.038,
+      "QBER": 0.1707,
+      "bits_clave": 4494,
+      "tasa_DI": 0.0,
+      "acierto_eva": 0.7728,
+      "veredicto": "ABORTAR"
+    },
+    {
+      "f": 0.9,
+      "rondas": 20000,
+      "S": -1.5182,
+      "sigma_S": 0.0387,
+      "QBER": 0.1858,
+      "bits_clave": 4408,
+      "tasa_DI": 0.0,
+      "acierto_eva": 0.804,
+      "veredicto": "ABORTAR"
+    },
+    {
+      "f": 1.0,
+      "rondas": 20000,
+      "S": -1.3774,
+      "sigma_S": 0.0397,
+      "QBER": 0.1986,
+      "bits_clave": 4531,
+      "tasa_DI": 0.0,
+      "acierto_eva": 0.8499,
+      "veredicto": "ABORTAR"
+    }
+  ],
+  "ángulo fijo 67,5°": [
+    {
+      "f": 0.0,
+      "rondas": 20000,
+      "S": -2.801,
+      "sigma_S": 0.0306,
+      "QBER": 0.0,
+      "bits_clave": 4533,
+      "tasa_DI": 0.9209,
+      "acierto_eva": 0.5,
+      "veredicto": "CLAVE ACEPTADA"
+    },
+    {
+      "f": 0.1,
+      "rondas": 20000,
+      "S": -2.6518,
+      "sigma_S": 0.0318,
+      "QBER": 0.0076,
+      "bits_clave": 4459,
+      "tasa_DI": 0.5896,
+      "acierto_eva": 0.5479,
+      "veredicto": "CLAVE ACEPTADA"
+    },
+    {
+      "f": 0.2,
+      "rondas": 20000,
+      "S": -2.5663,
+      "sigma_S": 0.0323,
+      "QBER": 0.0138,
+      "bits_clave": 4411,
+      "tasa_DI": 0.4323,
+      "acierto_eva": 0.5936,
+      "veredicto": "CLAVE ACEPTADA"
+    },
+    {
+      "f": 0.3,
+      "rondas": 20000,
+      "S": -2.4343,
+      "sigma_S": 0.0334,
+      "QBER": 0.018,
+      "bits_clave": 4438,
+      "tasa_DI": 0.2523,
+      "acierto_eva": 0.634,
+      "veredicto": "CLAVE ACEPTADA"
+    },
+    {
+      "f": 0.4,
+      "rondas": 20000,
+      "S": -2.3267,
+      "sigma_S": 0.0341,
+      "QBER": 0.0246,
+      "bits_clave": 4478,
+      "tasa_DI": 0.1062,
+      "acierto_eva": 0.6926,
+      "veredicto": "CLAVE ACEPTADA"
+    },
+    {
+      "f": 0.5,
+      "rondas": 20000,
+      "S": -2.084,
+      "sigma_S": 0.0355,
+      "QBER": 0.0312,
+      "bits_clave": 4391,
+      "tasa_DI": 0.0,
+      "acierto_eva": 0.7323,
+      "veredicto": "ABORTAR"
+    },
+    {
+      "f": 0.6,
+      "rondas": 20000,
+      "S": -1.9908,
+      "sigma_S": 0.0355,
+      "QBER": 0.0411,
+      "bits_clave": 4376,
+      "tasa_DI": 0.0,
+      "acierto_eva": 0.7816,
+      "veredicto": "ABORTAR"
+    },
+    {
+      "f": 0.7,
+      "rondas": 20000,
+      "S": -1.8639,
+      "sigma_S": 0.0363,
+      "QBER": 0.0518,
+      "bits_clave": 4480,
+      "tasa_DI": 0.0,
+      "acierto_eva": 0.8233,
+      "veredicto": "ABORTAR"
+    },
+    {
+      "f": 0.8,
+      "rondas": 20000,
+      "S": -1.684,
+      "sigma_S": 0.0367,
+      "QBER": 0.0573,
+      "bits_clave": 4483,
+      "tasa_DI": 0.0,
+      "acierto_eva": 0.8733,
+      "veredicto": "ABORTAR"
+    },
+    {
+      "f": 0.9,
+      "rondas": 20000,
+      "S": -1.5162,
+      "sigma_S": 0.0365,
+      "QBER": 0.0632,
+      "bits_clave": 4366,
+      "tasa_DI": 0.0,
+      "acierto_eva": 0.9173,
+      "veredicto": "ABORTAR"
+    },
+    {
+      "f": 1.0,
+      "rondas": 20000,
+      "S": -1.4426,
+      "sigma_S": 0.0364,
+      "QBER": 0.0728,
+      "bits_clave": 4421,
+      "tasa_DI": 0.0,
+      "acierto_eva": 0.9625,
+      "veredicto": "ABORTAR"
+    }
+  ]
+}

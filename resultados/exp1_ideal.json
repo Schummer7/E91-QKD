@@ -1,0 +1,26 @@
+{
+  "rondas": 20000,
+  "S": -2.8304,
+  "sigma_S": 0.0299,
+  "QBER": 0.0,
+  "bits_clave": 4504,
+  "tasa_DI": 1.0,
+  "acierto_eva": 0.5,
+  "veredicto": "CLAVE ACEPTADA",
+  "E": {
+    "a1b1": -0.7116,
+    "a1b2": 0.0492,
+    "a1b3": 0.7058,
+    "a2b1": -1.0,
+    "a2b2": -0.6864,
+    "a2b3": -0.0111,
+    "a3b1": -0.7093,
+    "a3b2": -1.0,
+    "a3b3": -0.7036
+  },
+  "otp": {
+    "mensaje": "Mensaje secreto de Alice",
+    "cifrado_hex": "fe8ca13e79c7e141601ba5e6242c992b7b190f4ebc7bf0cc",
+    "descifrado": "Mensaje secreto de Alice"
+  }
+}

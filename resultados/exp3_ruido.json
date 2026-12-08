@@ -1,0 +1,522 @@
+{
+  "umbrales_teoricos": {
+    "despolarizante": {
+      "p_S=2": 0.293,
+      "p_tasa_DI=0": 0.143
+    },
+    "bit-flip": {
+      "p_S=2": 0.293,
+      "p_tasa_DI=0": 0.18
+    },
+    "phase-flip": {
+      "p_S=2": 0.293,
+      "p_tasa_DI=0": 0.121
+    },
+    "amortiguamiento": {
+      "p_S=2": 0.376,
+      "p_tasa_DI=0": 0.199
+    },
+    "espia_azar": {
+      "f_S=2": 0.586,
+      "f_tasa_DI=0": 0.306
+    },
+    "espia_67.5": {
+      "f_S=2": 0.586,
+      "f_tasa_DI=0": 0.413
+    }
+  },
+  "medidas": {
+    "despolarizante": [
+      {
+        "p": 0.0,
+        "rondas": 20000,
+        "S": -2.8171,
+        "sigma_S": 0.0301,
+        "QBER": 0.0,
+        "bits_clave": 4420,
+        "tasa_DI": 0.9624,
+        "acierto_eva": 0.5,
+        "veredicto": "CLAVE ACEPTADA"
+      },
+      {
+        "p": 0.05,
+        "rondas": 20000,
+        "S": -2.6968,
+        "sigma_S": 0.0313,
+        "QBER": 0.0247,
+        "bits_clave": 4502,
+        "tasa_DI": 0.5565,
+        "acierto_eva": 0.5,
+        "veredicto": "CLAVE ACEPTADA"
+      },
+      {
+        "p": 0.1,
+        "rondas": 20000,
+        "S": -2.58,
+        "sigma_S": 0.0324,
+        "QBER": 0.0507,
+        "bits_clave": 4478,
+        "tasa_DI": 0.2658,
+        "acierto_eva": 0.5,
+        "veredicto": "CLAVE ACEPTADA"
+      },
+      {
+        "p": 0.15,
+        "rondas": 20000,
+        "S": -2.3755,
+        "sigma_S": 0.0342,
+        "QBER": 0.073,
+        "bits_clave": 4395,
+        "tasa_DI": 0.0,
+        "acierto_eva": 0.5,
+        "veredicto": "ABORTAR"
+      },
+      {
+        "p": 0.2,
+        "rondas": 20000,
+        "S": -2.276,
+        "sigma_S": 0.0353,
+        "QBER": 0.1031,
+        "bits_clave": 4510,
+        "tasa_DI": 0.0,
+        "acierto_eva": 0.5,
+        "veredicto": "ABORTAR"
+      },
+      {
+        "p": 0.25,
+        "rondas": 20000,
+        "S": -2.0571,
+        "sigma_S": 0.0365,
+        "QBER": 0.1224,
+        "bits_clave": 4452,
+        "tasa_DI": 0.0,
+        "acierto_eva": 0.5,
+        "veredicto": "ABORTAR"
+      },
+      {
+        "p": 0.3,
+        "rondas": 20000,
+        "S": -1.9349,
+        "sigma_S": 0.0372,
+        "QBER": 0.1506,
+        "bits_clave": 4461,
+        "tasa_DI": 0.0,
+        "acierto_eva": 0.5,
+        "veredicto": "ABORTAR"
+      },
+      {
+        "p": 0.35,
+        "rondas": 20000,
+        "S": -1.8628,
+        "sigma_S": 0.0373,
+        "QBER": 0.1665,
+        "bits_clave": 4222,
+        "tasa_DI": 0.0,
+        "acierto_eva": 0.5,
+        "veredicto": "ABORTAR"
+      },
+      {
+        "p": 0.4,
+        "rondas": 20000,
+        "S": -1.686,
+        "sigma_S": 0.0383,
+        "QBER": 0.2036,
+        "bits_clave": 4499,
+        "tasa_DI": 0.0,
+        "acierto_eva": 0.5,
+        "veredicto": "ABORTAR"
+      },
+      {
+        "p": 0.45,
+        "rondas": 20000,
+        "S": -1.6015,
+        "sigma_S": 0.0388,
+        "QBER": 0.2268,
+        "bits_clave": 4264,
+        "tasa_DI": 0.0,
+        "acierto_eva": 0.5,
+        "veredicto": "ABORTAR"
+      },
+      {
+        "p": 0.5,
+        "rondas": 20000,
+        "S": -1.4393,
+        "sigma_S": 0.0396,
+        "QBER": 0.2493,
+        "bits_clave": 4557,
+        "tasa_DI": 0.0,
+        "acierto_eva": 0.5,
+        "veredicto": "ABORTAR"
+      }
+    ],
+    "bit-flip": [
+      {
+        "p": 0.0,
+        "rondas": 20000,
+        "S": -2.8116,
+        "sigma_S": 0.0301,
+        "QBER": 0.0,
+        "bits_clave": 4462,
+        "tasa_DI": 0.9473,
+        "acierto_eva": 0.5,
+        "veredicto": "CLAVE ACEPTADA"
+      },
+      {
+        "p": 0.05,
+        "rondas": 20000,
+        "S": -2.726,
+        "sigma_S": 0.031,
+        "QBER": 0.0124,
+        "bits_clave": 4433,
+        "tasa_DI": 0.6757,
+        "acierto_eva": 0.5,
+        "veredicto": "CLAVE ACEPTADA"
+      },
+      {
+        "p": 0.1,
+        "rondas": 20000,
+        "S": -2.4878,
+        "sigma_S": 0.0329,
+        "QBER": 0.0221,
+        "bits_clave": 4435,
+        "tasa_DI": 0.2892,
+        "acierto_eva": 0.5,
+        "veredicto": "CLAVE ACEPTADA"
+      },
+      {
+        "p": 0.15,
+        "rondas": 20000,
+        "S": -2.4225,
+        "sigma_S": 0.0337,
+        "QBER": 0.0352,
+        "bits_clave": 4427,
+        "tasa_DI": 0.1498,
+        "acierto_eva": 0.5,
+        "veredicto": "CLAVE ACEPTADA"
+      },
+      {
+        "p": 0.2,
+        "rondas": 20000,
+        "S": -2.2122,
+        "sigma_S": 0.0346,
+        "QBER": 0.0433,
+        "bits_clave": 4385,
+        "tasa_DI": 0.0,
+        "acierto_eva": 0.5,
+        "veredicto": "ABORTAR"
+      },
+      {
+        "p": 0.25,
+        "rondas": 20000,
+        "S": -2.1484,
+        "sigma_S": 0.0348,
+        "QBER": 0.0661,
+        "bits_clave": 4466,
+        "tasa_DI": 0.0,
+        "acierto_eva": 0.5,
+        "veredicto": "ABORTAR"
+      },
+      {
+        "p": 0.3,
+        "rondas": 20000,
+        "S": -2.0682,
+        "sigma_S": 0.0355,
+        "QBER": 0.0725,
+        "bits_clave": 4523,
+        "tasa_DI": 0.0,
+        "acierto_eva": 0.5,
+        "veredicto": "ABORTAR"
+      },
+      {
+        "p": 0.35,
+        "rondas": 20000,
+        "S": -1.8616,
+        "sigma_S": 0.0363,
+        "QBER": 0.0907,
+        "bits_clave": 4499,
+        "tasa_DI": 0.0,
+        "acierto_eva": 0.5,
+        "veredicto": "ABORTAR"
+      },
+      {
+        "p": 0.4,
+        "rondas": 20000,
+        "S": -1.721,
+        "sigma_S": 0.0364,
+        "QBER": 0.0932,
+        "bits_clave": 4431,
+        "tasa_DI": 0.0,
+        "acierto_eva": 0.5,
+        "veredicto": "ABORTAR"
+      },
+      {
+        "p": 0.45,
+        "rondas": 20000,
+        "S": -1.5268,
+        "sigma_S": 0.0366,
+        "QBER": 0.1202,
+        "bits_clave": 4401,
+        "tasa_DI": 0.0,
+        "acierto_eva": 0.5,
+        "veredicto": "ABORTAR"
+      },
+      {
+        "p": 0.5,
+        "rondas": 20000,
+        "S": -1.3901,
+        "sigma_S": 0.0367,
+        "QBER": 0.1195,
+        "bits_clave": 4517,
+        "tasa_DI": 0.0,
+        "acierto_eva": 0.5,
+        "veredicto": "ABORTAR"
+      }
+    ],
+    "phase-flip": [
+      {
+        "p": 0.0,
+        "rondas": 20000,
+        "S": -2.8091,
+        "sigma_S": 0.0301,
+        "QBER": 0.0,
+        "bits_clave": 4383,
+        "tasa_DI": 0.9409,
+        "acierto_eva": 0.5,
+        "veredicto": "CLAVE ACEPTADA"
+      },
+      {
+        "p": 0.05,
+        "rondas": 20000,
+        "S": -2.6443,
+        "sigma_S": 0.0319,
+        "QBER": 0.0355,
+        "bits_clave": 4536,
+        "tasa_DI": 0.4221,
+        "acierto_eva": 0.5,
+        "veredicto": "CLAVE ACEPTADA"
+      },
+      {
+        "p": 0.1,
+        "rondas": 20000,
+        "S": -2.5786,
+        "sigma_S": 0.0324,
+        "QBER": 0.0758,
+        "bits_clave": 4496,
+        "tasa_DI": 0.1659,
+        "acierto_eva": 0.5,
+        "veredicto": "CLAVE ACEPTADA"
+      },
+      {
+        "p": 0.15,
+        "rondas": 20000,
+        "S": -2.3937,
+        "sigma_S": 0.0336,
+        "QBER": 0.1078,
+        "bits_clave": 4464,
+        "tasa_DI": 0.0,
+        "acierto_eva": 0.5,
+        "veredicto": "ABORTAR"
+      },
+      {
+        "p": 0.2,
+        "rondas": 20000,
+        "S": -2.2548,
+        "sigma_S": 0.0345,
+        "QBER": 0.145,
+        "bits_clave": 4455,
+        "tasa_DI": 0.0,
+        "acierto_eva": 0.5,
+        "veredicto": "ABORTAR"
+      },
+      {
+        "p": 0.25,
+        "rondas": 20000,
+        "S": -2.0997,
+        "sigma_S": 0.0356,
+        "QBER": 0.1936,
+        "bits_clave": 4488,
+        "tasa_DI": 0.0,
+        "acierto_eva": 0.5,
+        "veredicto": "ABORTAR"
+      },
+      {
+        "p": 0.3,
+        "rondas": 20000,
+        "S": -2.0421,
+        "sigma_S": 0.0355,
+        "QBER": 0.2232,
+        "bits_clave": 4418,
+        "tasa_DI": 0.0,
+        "acierto_eva": 0.5,
+        "veredicto": "ABORTAR"
+      },
+      {
+        "p": 0.35,
+        "rondas": 20000,
+        "S": -1.8922,
+        "sigma_S": 0.0362,
+        "QBER": 0.2552,
+        "bits_clave": 4439,
+        "tasa_DI": 0.0,
+        "acierto_eva": 0.5,
+        "veredicto": "ABORTAR"
+      },
+      {
+        "p": 0.4,
+        "rondas": 20000,
+        "S": -1.7254,
+        "sigma_S": 0.0365,
+        "QBER": 0.2939,
+        "bits_clave": 4553,
+        "tasa_DI": 0.0,
+        "acierto_eva": 0.5,
+        "veredicto": "ABORTAR"
+      },
+      {
+        "p": 0.45,
+        "rondas": 20000,
+        "S": -1.503,
+        "sigma_S": 0.037,
+        "QBER": 0.3374,
+        "bits_clave": 4461,
+        "tasa_DI": 0.0,
+        "acierto_eva": 0.5,
+        "veredicto": "ABORTAR"
+      },
+      {
+        "p": 0.5,
+        "rondas": 20000,
+        "S": -1.4033,
+        "sigma_S": 0.0368,
+        "QBER": 0.3823,
+        "bits_clave": 4405,
+        "tasa_DI": 0.0,
+        "acierto_eva": 0.5,
+        "veredicto": "ABORTAR"
+      }
+    ],
+    "amortiguamiento": [
+      {
+        "p": 0.0,
+        "rondas": 20000,
+        "S": -2.8709,
+        "sigma_S": 0.0295,
+        "QBER": 0.0,
+        "bits_clave": 4447,
+        "tasa_DI": 1.0,
+        "acierto_eva": 0.5,
+        "veredicto": "CLAVE ACEPTADA"
+      },
+      {
+        "p": 0.05,
+        "rondas": 20000,
+        "S": -2.7131,
+        "sigma_S": 0.031,
+        "QBER": 0.0154,
+        "bits_clave": 4412,
+        "tasa_DI": 0.6353,
+        "acierto_eva": 0.5,
+        "veredicto": "CLAVE ACEPTADA"
+      },
+      {
+        "p": 0.1,
+        "rondas": 20000,
+        "S": -2.665,
+        "sigma_S": 0.0317,
+        "QBER": 0.0279,
+        "bits_clave": 4514,
+        "tasa_DI": 0.4901,
+        "acierto_eva": 0.5,
+        "veredicto": "CLAVE ACEPTADA"
+      },
+      {
+        "p": 0.15,
+        "rondas": 20000,
+        "S": -2.5079,
+        "sigma_S": 0.0331,
+        "QBER": 0.0491,
+        "bits_clave": 4497,
+        "tasa_DI": 0.183,
+        "acierto_eva": 0.5,
+        "veredicto": "CLAVE ACEPTADA"
+      },
+      {
+        "p": 0.2,
+        "rondas": 20000,
+        "S": -2.3998,
+        "sigma_S": 0.0339,
+        "QBER": 0.0675,
+        "bits_clave": 4355,
+        "tasa_DI": 0.0,
+        "acierto_eva": 0.5,
+        "veredicto": "ABORTAR"
+      },
+      {
+        "p": 0.25,
+        "rondas": 20000,
+        "S": -2.2754,
+        "sigma_S": 0.035,
+        "QBER": 0.0798,
+        "bits_clave": 4500,
+        "tasa_DI": 0.0,
+        "acierto_eva": 0.5,
+        "veredicto": "ABORTAR"
+      },
+      {
+        "p": 0.3,
+        "rondas": 20000,
+        "S": -2.1614,
+        "sigma_S": 0.0354,
+        "QBER": 0.1007,
+        "bits_clave": 4431,
+        "tasa_DI": 0.0,
+        "acierto_eva": 0.5,
+        "veredicto": "ABORTAR"
+      },
+      {
+        "p": 0.35,
+        "rondas": 20000,
+        "S": -2.0914,
+        "sigma_S": 0.0361,
+        "QBER": 0.1173,
+        "bits_clave": 4474,
+        "tasa_DI": 0.0,
+        "acierto_eva": 0.5,
+        "veredicto": "ABORTAR"
+      },
+      {
+        "p": 0.4,
+        "rondas": 20000,
+        "S": -1.961,
+        "sigma_S": 0.0368,
+        "QBER": 0.1306,
+        "bits_clave": 4480,
+        "tasa_DI": 0.0,
+        "acierto_eva": 0.5,
+        "veredicto": "ABORTAR"
+      },
+      {
+        "p": 0.45,
+        "rondas": 20000,
+        "S": -1.8469,
+        "sigma_S": 0.0373,
+        "QBER": 0.1531,
+        "bits_clave": 4389,
+        "tasa_DI": 0.0,
+        "acierto_eva": 0.5,
+        "veredicto": "ABORTAR"
+      },
+      {
+        "p": 0.5,
+        "rondas": 20000,
+        "S": -1.7431,
+        "sigma_S": 0.038,
+        "QBER": 0.1717,
+        "bits_clave": 4437,
+        "tasa_DI": 0.0,
+        "acierto_eva": 0.5,
+        "veredicto": "ABORTAR"
+      }
+    ]
+  }
+}

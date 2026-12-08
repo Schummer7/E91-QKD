@@ -1,0 +1,17 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "e91-qkd"
+version = "0.1.0"
+description = "Protocolo E91 de distribución cuántica de claves en Qiskit"
+authors = [{ name = "Ignacio Jiménez Martín" }, { name = "Carlos Schümmer Bengoa" }]
+requires-python = ">=3.10"
+dependencies = ["qiskit>=2.0", "qiskit-aer>=0.17", "qiskit-ibm-runtime>=0.40", "numpy", "matplotlib"]
+
+[project.optional-dependencies]
+dev = ["pytest"]
+
+[tool.setuptools.packages.find]
+where = ["src"]
